@@ -1,0 +1,40 @@
+{
+  "name": "cyberdyne-cli",
+  "version": "0.1.0",
+  "description": "CYBERDYNE terminal banner — a no-dependency ASCII reveal animation: the CYBERDYNE wordmark assembles out of dot/ASCII noise, then GET PAID BY AI scrambles into place.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Cyberdyne <serafino@cyberdyne-os.xyz>",
+  "homepage": "https://cyberdyne-os.xyz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cyberdyne-OS/cyberdyne-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Cyberdyne-OS/cyberdyne-cli/issues"
+  },
+  "keywords": [
+    "ascii",
+    "ascii-art",
+    "terminal",
+    "banner",
+    "cli",
+    "ansi",
+    "cyberdyne",
+    "get-paid-by-ai"
+  ],
+  "bin": {
+    "cyberdyne": "cyberdyne.mjs"
+  },
+  "files": [
+    "cyberdyne.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node cyberdyne.mjs"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
